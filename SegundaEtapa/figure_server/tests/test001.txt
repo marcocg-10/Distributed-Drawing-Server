@@ -1,0 +1,3 @@
+BEGIN/GET/Disk-01/squirtle.txt/END
+BEGIN/GET/Disk-01/sid.txt/END
+SALIR

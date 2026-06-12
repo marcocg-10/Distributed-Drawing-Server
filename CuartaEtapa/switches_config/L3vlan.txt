@@ -1,0 +1,18 @@
+vlan 110
+name Grupo1
+exit
+vlan 120
+name Grupo2
+exit
+vlan 130
+name Grupo3
+exit
+vlan 140
+name Grupo4
+exit
+vlan 150
+name Grupo5
+exit
+vlan 160
+name Grupo6
+exit

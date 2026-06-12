@@ -1,0 +1,8 @@
+BEGIN/OBJECTS/END
+BEGIN/GET/Disk-01/linux.txt/END
+BEGIN/GET/Disk-01/sonic.txt/END
+BEGIN/GET/Disk-01/sid.txt/END
+BEGIN/GET/Disk-01/kermit.txt/END
+BEGIN/GET/Disk-01/squirtle.txt/END
+BEGIN/GET/Disk-01/pikachu.txt/END
+SALIR

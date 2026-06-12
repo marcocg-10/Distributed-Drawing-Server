@@ -1,0 +1,3 @@
+BEGIN/OBJECTS
+BEGIN/Disk-01/kermit.txt/END
+SALIR
